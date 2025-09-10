@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "lv_obj_pos.h": "c",
+        "lv_gpu_stm32_dma2d.h": "c",
+        "lv_gc.h": "c",
+        "lv_assert.h": "c",
+        "lv_hal_tick.h": "c",
+        "lv_ll.h": "c",
+        "lv_demo_widgets.h": "c",
+        "lv_conf_internal.h": "c"
+    }
+}
